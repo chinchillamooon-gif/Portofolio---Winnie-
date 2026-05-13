@@ -1,0 +1,502 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://127.0.0.1:5500/index.html#contact
+Subject: Portofolio Winnie Virgiante
+Date: Tue, 12 May 2026 16:27:01 +0700
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--900IbNmayokcEBzIzF5RgOLZJHhADZDKYaprqtbN01----"
+
+
+------MultipartBoundary--900IbNmayokcEBzIzF5RgOLZJHhADZDKYaprqtbN01----
+Content-Type: text/html
+Content-ID: <frame-0A9956C75DD6D72804757DC6D245BF03@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/index.html#contact
+
+<!DOCTYPE html><html lang=3D"id"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8">
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D=
+1.0">
+  <title>Portofolio Winnie Virgiante</title>
+ =20
+ =20
+<link rel=3D"stylesheet" href=3D"http://127.0.0.1:5500/styles.css?_cacheOve=
+rride=3D1778577959229"><link href=3D"https://fonts.googleapis.com/css2?fami=
+ly=3DPoppins:wght@300;400;600;700&amp;family=3DPlayfair+Display:wght@400;70=
+0&amp;display=3Dswap&amp;_cacheOverride=3D1778577959229" rel=3D"stylesheet"=
+></head>
+<body>
+  <!-- Loading Animation -->
+  <div id=3D"loading" class=3D"loading-overlay" style=3D"opacity: 0; pointe=
+r-events: none;">
+    <div class=3D"loading-spinner"></div>
+  </div>
+  <header class=3D"hero">
+    <div class=3D"container">
+      <div class=3D"hero-content">
+        <div class=3D"avatar">=F0=9F=91=A9=E2=80=8D=F0=9F=8E=93</div>
+        <div class=3D"hero-text">
+          <p class=3D"eyebrow">Portofolio Pribadi</p>
+          <h1>Winnie Virgiante</h1>
+          <p class=3D"subtitle">Siswa SMA UPHC Karawaci yang kreatif, berum=
+ur 17 tahun, dan tertarik pada digital marketing.</p>
+          <div class=3D"hero-actions">
+            <a href=3D"http://127.0.0.1:5500/index.html#about" class=3D"but=
+ton">Tentang Saya</a>
+            <a href=3D"http://127.0.0.1:5500/index.html#contact" class=3D"b=
+utton button-secondary">Kontak</a>
+            <a href=3D"http://127.0.0.1:5500/index.html#" class=3D"button" =
+id=3D"downloadBtn" title=3D"Download CV">=F0=9F=93=A5 Download CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id=3D"about" class=3D"section container">
+      <h2>Tentang Saya</h2>
+      <p>Merupakan siswi dari UPH College yang memiliki ketertarikan dalam =
+bidang Digital Marketing.=20
+
+      </p>
+      <div class=3D"info-grid">
+        <div class=3D"info-card">
+          <h3>=F0=9F=91=A4 Nama</h3>
+          <p>Winnie Virgiante</p>
+        </div>
+        <div class=3D"info-card">
+          <h3>=F0=9F=8E=82 Umur</h3>
+          <p>17 tahun</p>
+        </div>
+        <div class=3D"info-card">
+          <h3>=F0=9F=8F=A0 Asal</h3>
+          <p>Jakarta</p>
+        </div>
+        <div class=3D"info-card">
+          <h3>=F0=9F=8E=93 SMA</h3>
+          <p><a href=3D"https://www.uphcollege.com/id/home" target=3D"_blan=
+k" rel=3D"noopener">UPH College</a></p>
+        </div>
+        <div class=3D"info-card">
+          <h3>=F0=9F=8F=AB SMP</h3>
+          <p><a href=3D"https://mutiarabangsa.sch.id/mutiarabangsa2/" targe=
+t=3D"_blank" rel=3D"noopener">Mutiara Bangsa 2</a></p>
+        </div>
+      </div>
+      <div class=3D"education-section info-card">
+        <h3>=F0=9F=8E=93 Pendidikan Saat Ini</h3>
+        <p>2023 - sekarang | UPHC College | Jurusan Bisnis &amp; Akuntansi<=
+/p>
+        <p>Dalam jurusan bisnis, saya mempelajari mengenai manajemen, ekono=
+mi, bagaimana cara membangun suatu usaha serta riset. Dalam jurusan akuntan=
+si, saya mempelajari bagaimana cara untuk menggunakan perangkat seperti Mic=
+rosoft Excel, pembuatan laporan keuangan.</p>
+      </div>
+    </section>
+
+    <section id=3D"experience" class=3D"section container">
+      <h2>Pengalaman</h2>
+      <p>June 2025 - July 2025 | Internship | PT Maspion</p>
+      <div class=3D"project-card">
+        <ul class=3D"experience-list">
+          <li>Mengerjakan jurnal penjualan dan pembelian.</li>
+          <li>Menghitung pendapatan bersih.</li>
+          <li>Melatih kerja sama dalam lingkungan kerja.</li>
+          <li>Menyusun dan merapikan data transaksi.</li>
+        </ul>
+      </div>
+    </section>
+
+ <section id=3D"skills" class=3D"section container">
+      <h2>Kemampuan
+      </h2>
+      <ul class=3D"skills-list">
+        <li>Kerja sama</li>
+        <li>Pembukuan</li>
+        <li>Bertanggung jawab</li>
+        <li>Manajemen waktu</li>
+        <li>Skill organisasi</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer id=3D"contact" class=3D"footer container">
+    <div class=3D"contact-card">
+      <h2>Kontak</h2>
+      <p><span class=3D"contact-label">Email</span> <span class=3D"contact-=
+colon">:</span> <a href=3D"mailto:wvirgiante@gmail.com">wvirgiante@gmail.co=
+m</a></p>
+      <p><span class=3D"contact-label">Telp</span> <span class=3D"contact-c=
+olon">:</span> <a href=3D"tel:+62 812 1167 7887">+62 812 1167 7887</a></p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id=3D"scrollToTopBtn" class=3D"scroll-to-top" title=3D"Kembali ke=
+ atas">
+    =E2=86=91 Top
+  </button>
+
+ =20
+<!-- Code injected by live-server -->
+
+
+
+</body></html>
+------MultipartBoundary--900IbNmayokcEBzIzF5RgOLZJHhADZDKYaprqtbN01----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap&_cacheOverride=1778577959229
+
+@charset "utf-8";
+
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weig=
+ht: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/playfair=
+display/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgEM86xRbPQ.woff2") format("woff=
+2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weig=
+ht: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/playfair=
+display/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgEM86xRbPQ.woff2") format("woff=
+2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, =
+U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20=
+AB; }
+
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weig=
+ht: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/playfair=
+display/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgEM86xRbPQ.woff2") format("woff=
+2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, =
+U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-=
+20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weig=
+ht: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/playfair=
+display/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2") format("woff2")=
+; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, =
+U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U=
++2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weig=
+ht: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/playfair=
+display/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTjYgEM86xRbPQ.woff2") format("woff=
+2"); unicode-range: U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116; }
+
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weig=
+ht: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/playfair=
+display/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTPYgEM86xRbPQ.woff2") format("woff=
+2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, =
+U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20=
+AB; }
+
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weig=
+ht: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/playfair=
+display/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTLYgEM86xRbPQ.woff2") format("woff=
+2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, =
+U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-=
+20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Playfair Display"; font-style: normal; font-weig=
+ht: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/playfair=
+display/v40/nuFiD-vYSZviVYUb_rj3ij__anPXDTzYgEM86xQ.woff2") format("woff2")=
+; unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, =
+U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U=
++2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLDz8Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-9=
+7F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, =
+U+A8E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLDz8Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2=
+BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00=
+-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, =
+U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 300; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLDz8Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+=
+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000=
+-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiEyp8=
+kv8JHgFVrJJbecnFHGPezSQ.woff2") format("woff2"); unicode-range: U+900-97F, =
+U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8=
+E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiEyp8=
+kv8JHgFVrJJnecnFHGPezSQ.woff2") format("woff2"); unicode-range: U+100-2BA, =
+U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DB=
+F, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C=
+60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 400; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiEyp8=
+kv8JHgFVrJJfecnFHGPc.woff2") format("woff2"); unicode-range: U+0-FF, U+131,=
+ U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206=
+F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLEj6Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-9=
+7F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, =
+U+A8E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLEj6Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2=
+BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00=
+-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, =
+U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 600; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLEj6Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+=
+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000=
+-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLCz7Z11lFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+900-9=
+7F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, =
+U+A8E0-A8FF, U+11B00-11B09; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLCz7Z1JlFd2JQEl8qw.woff2") format("woff2"); unicode-range: U+100-2=
+BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00=
+-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, =
+U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: Poppins; font-style: normal; font-weight: 700; fo=
+nt-display: swap; src: url("https://fonts.gstatic.com/s/poppins/v24/pxiByp8=
+kv8JHgFVrLCz7Z1xlFd2JQEk.woff2") format("woff2"); unicode-range: U+0-FF, U+=
+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000=
+-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--900IbNmayokcEBzIzF5RgOLZJHhADZDKYaprqtbN01----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: http://127.0.0.1:5500/styles.css?_cacheOverride=1778577959229
+
+@charset "utf-8";
+
+html { scroll-behavior: smooth; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; line-height: 1.65; min-height: 100vh; background: radia=
+l-gradient(circle at left top, rgba(245, 228, 241, 0.65), transparent 28%) =
+0% 0% / 100px 100px, radial-gradient(circle at 90% 10%, rgba(249, 230, 242,=
+ 0.75), transparent 25%), linear-gradient(rgb(255, 248, 251) 0%, rgb(255, 2=
+55, 255) 60%, rgb(252, 240, 248) 100%), url("data:image/svg+xml,<svg xmlns=
+=3D\"http://www.w3.org/2000/svg\" viewBox=3D\"0 0 100 100\"><circle cx=3D\"=
+50\" cy=3D\"50\" r=3D\"2\" fill=3D\"%23c52d84\" opacity=3D\"0.1\"/></svg>")=
+ repeat; }
+
+img { max-width: 100%; display: block; }
+
+a { color: rgb(197, 45, 132); text-decoration: none; }
+
+a:hover { text-decoration: underline; }
+
+.container { width: min(1080px, 100% - 2rem); margin: 0px auto; }
+
+.hero { position: relative; padding: 4rem 0px 2rem; background: linear-grad=
+ient(rgba(255, 209, 220, 0.18), rgba(255, 255, 255, 0.8)); color: rgb(44, 2=
+9, 61); border-bottom: 1px solid rgb(236, 231, 240); }
+
+.hero-content { display: flex; align-items: center; gap: 2rem; }
+
+.avatar { font-size: 6rem; background: linear-gradient(135deg, rgb(249, 242=
+, 248), rgb(255, 255, 255)); border-radius: 50%; width: 120px; height: 120p=
+x; display: flex; align-items: center; justify-content: center; box-shadow:=
+ rgba(197, 45, 132, 0.2) 0px 10px 30px; animation: 2s ease 0s infinite norm=
+al none running bounce; }
+
+@keyframes bounce {=20
+  0%, 20%, 50%, 80%, 100% { transform: translateY(0px); }
+  40% { transform: translateY(-10px); }
+  60% { transform: translateY(-5px); }
+}
+
+.hero::before { content: ""; position: absolute; inset: 0px; background: ra=
+dial-gradient(circle at 20% 20%, rgba(197, 45, 132, 0.12), transparent 28%)=
+, radial-gradient(circle at 80% 10%, rgba(255, 209, 220, 0.16), transparent=
+ 22%); pointer-events: none; }
+
+.hero::after { content: ""; position: absolute; inset: 0px; background: lin=
+ear-gradient(rgba(255, 255, 255, 0.94), transparent 45%); pointer-events: n=
+one; }
+
+.eyebrow { margin: 0px 0px 1rem; font-size: 0.85rem; letter-spacing: 0.18em=
+; text-transform: uppercase; color: rgb(124, 107, 143); }
+
+.hero h1 { margin: 0px; font-size: clamp(2.5rem, 5vw, 3.5rem); line-height:=
+ 1.05; font-family: "Playfair Display", serif; }
+
+.subtitle { max-width: 680px; margin: 1rem 0px 1.5rem; font-size: 1.05rem; =
+color: rgb(93, 80, 112); }
+
+.contact-info { margin: 1rem 0px 1.5rem; }
+
+.contact-info p { margin: 0.4rem 0px; font-size: 1rem; color: rgb(93, 80, 1=
+12); }
+
+.contact-info a { color: rgb(197, 45, 132); }
+
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+
+.button { display: inline-flex; align-items: center; justify-content: cente=
+r; padding: 0.85rem 1.3rem; border-radius: 50px; background: linear-gradien=
+t(135deg, rgb(249, 242, 248), rgb(255, 255, 255)); color: rgb(197, 45, 132)=
+; border: 2px solid rgba(197, 45, 132, 0.3); font-weight: 700; transition: =
+0.3s; box-shadow: rgba(197, 45, 132, 0.1) 0px 4px 15px; }
+
+.button:hover { background: linear-gradient(135deg, rgb(197, 45, 132), rgb(=
+233, 30, 99)); color: rgb(255, 255, 255); transform: translateY(-2px); box-=
+shadow: rgba(197, 45, 132, 0.3) 0px 8px 25px; }
+
+.button-secondary { background: transparent; color: rgb(197, 45, 132); bord=
+er: 2px solid rgba(197, 45, 132, 0.3); }
+
+.button-secondary:hover { background: rgba(197, 45, 132, 0.1); color: rgb(1=
+97, 45, 132); }
+
+.section { padding: 3rem 0px; animation: 0.8s ease-out 0s 1 normal none run=
+ning fadeInUp; }
+
+@keyframes fadeInUp {=20
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+.section h2 { margin: 0px 0px 1rem; font-size: clamp(1.8rem, 3vw, 2.3rem); =
+color: rgb(44, 29, 61); font-family: "Playfair Display", serif; }
+
+#about > p { max-width: none; margin: 0px 0px 1rem; }
+
+.section p { max-width: 720px; margin: 0px 0px 1rem; color: rgb(93, 80, 112=
+); }
+
+.info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(=
+200px, 1fr)); gap: 1rem; }
+
+.info-card { animation: 0.8s ease-out 0s 1 normal forwards running fadeInUp=
+; opacity: 0; }
+
+.info-card:nth-child(1) { animation-delay: 0.1s; }
+
+.info-card:nth-child(2) { animation-delay: 0.2s; }
+
+.info-card:nth-child(3) { animation-delay: 0.3s; }
+
+.info-card:nth-child(4) { animation-delay: 0.4s; }
+
+.info-card:nth-child(5) { animation-delay: 0.5s; }
+
+.info-card, .project-card { padding: 1.5rem; border-radius: 25px; backgroun=
+d: rgba(255, 255, 255, 0.8); border: 2px solid rgba(197, 45, 132, 0.2); box=
+-shadow: rgba(197, 45, 132, 0.1) 0px 8px 32px; backdrop-filter: blur(10px);=
+ transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s; }
+
+.info-card:hover, .project-card:hover { transform: translateY(-8px) scale(1=
+.02); box-shadow: rgba(197, 45, 132, 0.2) 0px 15px 40px; border-color: rgba=
+(197, 45, 132, 0.4); }
+
+.info-card h3, .project-card h3 { margin: 0px 0px 0.75rem; font-size: 1rem;=
+ color: rgb(63, 44, 81); }
+
+.skills-list { display: grid; gap: 0.75rem; list-style: none; padding: 0px;=
+ margin: 0px; }
+
+.skills-list li { padding: 1rem 1.25rem; border-radius: 25px; background: r=
+gba(255, 255, 255, 0.8); border: 2px solid rgba(197, 45, 132, 0.2); backdro=
+p-filter: blur(10px); transition: transform 0.3s, background 0.3s, border-c=
+olor 0.3s; }
+
+.skills-list li:hover { transform: scale(1.08); background: linear-gradient=
+(135deg, rgba(249, 242, 248, 0.9), rgba(255, 255, 255, 0.9)); border-color:=
+ rgba(197, 45, 132, 0.4); }
+
+.experience-list { list-style: none; padding: 0px; margin: 0px; }
+
+.experience-list li { margin: 0.5rem 0px; color: rgb(93, 80, 112); }
+
+.education-section { margin-top: 1.5rem; animation: 0.8s ease-out 0.6s 1 no=
+rmal forwards running fadeInUp; opacity: 0; }
+
+.education-section p { max-width: none; }
+
+.education-section h3 { margin: 0px 0px 0.75rem; font-size: 1rem; color: rg=
+b(63, 44, 81); }
+
+.education-section p { margin: 0.5rem 0px; color: rgb(93, 80, 112); }
+
+.footer { padding: 3rem 0px; background: transparent; color: rgb(44, 29, 61=
+); display: flex; justify-content: center; }
+
+.contact-card { padding: 2rem; border-radius: 64px; background: rgb(255, 25=
+5, 255); border: 1px solid rgb(236, 231, 240); box-shadow: none; width: 420=
+px; animation: 0.8s ease-out 0.8s 1 normal forwards running fadeInUp; opaci=
+ty: 0; }
+
+.contact-card h2 { margin: 0px 0px 1.5rem; text-align: center; }
+
+.contact-card p { margin: 0.75rem 0px; color: rgb(93, 80, 112); text-align:=
+ left; display: flex; align-items: center; gap: 0.5rem; }
+
+.contact-label { display: inline-block; min-width: 40px; font-weight: 600; =
+color: rgb(63, 44, 81); }
+
+.contact-colon { color: rgb(197, 45, 132); font-weight: 600; }
+
+.contact-card a { color: rgb(197, 45, 132); }
+
+.loading-overlay { position: fixed; top: 0px; left: 0px; width: 100%; heigh=
+t: 100%; background: linear-gradient(135deg, rgb(255, 248, 251), rgb(252, 2=
+40, 248)); display: flex; align-items: center; justify-content: center; z-i=
+ndex: 9999; opacity: 1; transition: opacity 0.5s ease-out; pointer-events: =
+auto; }
+
+.loading-spinner { width: 50px; height: 50px; border-width: 4px; border-sty=
+le: solid; border-color: rgb(197, 45, 132) rgba(197, 45, 132, 0.2) rgba(197=
+, 45, 132, 0.2); border-image: initial; border-radius: 50%; animation: 1s l=
+inear 0s infinite normal none running spin; }
+
+@keyframes spin {=20
+  100% { transform: rotate(360deg); }
+}
+
+.scroll-to-top { position: fixed; bottom: 30px; right: 30px; width: 50px; h=
+eight: 50px; background: linear-gradient(135deg, rgb(197, 45, 132), rgb(233=
+, 30, 99)); color: white; border-width: medium; border-style: none; border-=
+color: currentcolor; border-image: initial; border-radius: 50%; font-size: =
+1.2rem; cursor: pointer; opacity: 0; visibility: hidden; transform: transla=
+teY(20px); transition: 0.3s; box-shadow: rgba(197, 45, 132, 0.3) 0px 4px 15=
+px; z-index: 100; font-weight: 700; }
+
+.scroll-to-top.show { opacity: 1; visibility: visible; transform: translate=
+Y(0px); }
+
+.scroll-to-top:hover { transform: translateY(-5px); box-shadow: rgba(197, 4=
+5, 132, 0.5) 0px 8px 25px; }
+
+@media (max-width: 640px) {
+  .scroll-to-top { bottom: 20px; right: 20px; width: 45px; height: 45px; fo=
+nt-size: 1rem; }
+}
+
+@media (max-width: 640px) {
+  .hero { padding-top: 2.5rem; }
+  .hero-actions { flex-direction: column; }
+  .info-card, .project-card, .contact-card { padding: 1.25rem; }
+}
+------MultipartBoundary--900IbNmayokcEBzIzF5RgOLZJHhADZDKYaprqtbN01------

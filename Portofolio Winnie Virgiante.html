@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Winnie Virgiante</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Loading Animation -->
+  <div id="loading" class="loading-overlay">
+    <div class="loading-spinner"></div>
+  </div>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="avatar">👩‍🎓</div>
+        <div class="hero-text">
+          <p class="eyebrow">Portofolio Pribadi</p>
+          <h1>Winnie Virgiante</h1>
+          <p class="subtitle">Siswa SMA UPHC Karawaci yang kreatif, berumur 17 tahun, dan tertarik pada digital marketing.</p>
+          <div class="hero-actions">
+            <a href="#about" class="button">Tentang Saya</a>
+            <a href="#contact" class="button button-secondary">Kontak</a>
+            <a href="#" class="button" id="downloadBtn" title="Download CV">📥 Download CV</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section container">
+      <h2>Tentang Saya</h2>
+      <p>Merupakan siswi dari UPH College yang memiliki ketertarikan dalam bidang Digital Marketing. 
+
+      </p>
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>👤 Nama</h3>
+          <p>Winnie Virgiante</p>
+        </div>
+        <div class="info-card">
+          <h3>🎂 Umur</h3>
+          <p>17 tahun</p>
+        </div>
+        <div class="info-card">
+          <h3>🏠 Asal</h3>
+          <p>Jakarta</p>
+        </div>
+        <div class="info-card">
+          <h3>🎓 SMA</h3>
+          <p><a href="https://www.uphcollege.com/id/home" target="_blank" rel="noopener">UPH College</a></p>
+        </div>
+        <div class="info-card">
+          <h3>🏫 SMP</h3>
+          <p><a href="https://mutiarabangsa.sch.id/mutiarabangsa2/" target="_blank" rel="noopener">Mutiara Bangsa 2</a></p>
+        </div>
+      </div>
+      <div class="education-section info-card">
+        <h3>🎓 Pendidikan Saat Ini</h3>
+        <p>2023 - sekarang | UPHC College | Jurusan Bisnis & Akuntansi</p>
+        <p>Dalam jurusan bisnis, saya mempelajari mengenai manajemen, ekonomi, bagaimana cara membangun suatu usaha serta riset. Dalam jurusan akuntansi, saya mempelajari bagaimana cara untuk menggunakan perangkat seperti Microsoft Excel, pembuatan laporan keuangan.</p>
+      </div>
+    </section>
+
+    <section id="experience" class="section container">
+      <h2>Pengalaman</h2>
+      <p>June 2025 - July 2025 | Internship | PT Maspion</p>
+      <div class="project-card">
+        <ul class="experience-list">
+          <li>Mengerjakan jurnal penjualan dan pembelian.</li>
+          <li>Menghitung pendapatan bersih.</li>
+          <li>Melatih kerja sama dalam lingkungan kerja.</li>
+          <li>Menyusun dan merapikan data transaksi.</li>
+        </ul>
+      </div>
+    </section>
+
+ <section id="skills" class="section container">
+      <h2>Kemampuan
+      </h2>
+      <ul class="skills-list">
+        <li>Kerja sama</li>
+        <li>Pembukuan</li>
+        <li>Bertanggung jawab</li>
+        <li>Manajemen waktu</li>
+        <li>Skill organisasi</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer id="contact" class="footer container">
+    <div class="contact-card">
+      <h2>Kontak</h2>
+      <p><span class="contact-label">Email</span> <span class="contact-colon">:</span> <a href="mailto:wvirgiante@gmail.com">wvirgiante@gmail.com</a></p>
+      <p><span class="contact-label">Telp</span> <span class="contact-colon">:</span> <a href="tel:+62 812 1167 7887">+62 812 1167 7887</a></p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollToTopBtn" class="scroll-to-top" title="Kembali ke atas">
+    ↑ Top
+  </button>
+
+  <script>
+    // Loading Animation
+    window.addEventListener('load', function() {
+      const loading = document.getElementById('loading');
+      loading.style.opacity = '0';
+      loading.style.pointerEvents = 'none';
+      loading.addEventListener('transitionend', function() {
+        loading.style.display = 'none';
+      });
+    });
+
+    // Scroll to Top Button
+    const scrollToTopBtn = document.getElementById('scrollToTopBtn');
+    
+    window.addEventListener('scroll', function() {
+      if (window.scrollY > 300) {
+        scrollToTopBtn.classList.add('show');
+      } else {
+        scrollToTopBtn.classList.remove('show');
+      }
+    });
+
+    scrollToTopBtn.addEventListener('click', function() {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    // Download CV Button
+    const downloadBtn = document.getElementById('downloadBtn');
+    downloadBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      alert('CV Download Feature:\nUntuk mengaktifkan fitur ini, silakan upload file CV.pdf ke folder project.\n\nContoh: /Users/gotradeintern/Documents/Website 1/CV.pdf');
+    });
+  </script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+</html>
